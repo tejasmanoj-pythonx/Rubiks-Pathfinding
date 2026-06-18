@@ -1,5 +1,10 @@
 # Rubiks-Pathfinding-Planning
 
+Sources:<br>
+https://en.wikipedia.org/wiki/Rotation_matrix<br>
+https://en.wikipedia.org/wiki/3D_projection#Perspective_projection<br>
+https://www.cube20.org/
+
 Rubiks Cube in General <br>
 The total amount of permutations for a rubiks cube is ~4.3 x 10^19 which is about 4 quintillion.<br>
 Proven maximum of 20 moves to solve any scambled cube from any state (God's Number).<br>
